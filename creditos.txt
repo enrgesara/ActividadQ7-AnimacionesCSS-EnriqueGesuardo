@@ -1,0 +1,25 @@
+CRÉDITOS Y LICENCIAS DE IMÁGENES - GUARDERÍA PASITOS
+
+1. Archivo: logo-guarderia.png
+   - Descripción: Icono de casita de guardería con corazón, puzle y dos niños.
+   - Autor: gravisio
+   - Origen: https://www.flaticon.es/icono-gratis/guarderia_18320541?term=guarderia&page=1&position=14&origin=search&related_id=18320541
+   - Licencia: Flaticon License
+
+2. Archivo: ninos.png
+   - Descripción: Icono de cara de bebé/niño con contorno azul.
+   - Autor: popcornarts
+   - Origen: https://www.flaticon.es/icono-gratis/bebe_11534126?term=ilustraci%C3%B3n+ni%C3%B1os&page=1&position=1&origin=search&related_id=11534126
+   - Licencia: Flaticon License
+
+3. Archivo: guarderia.png
+   - Descripción: Icono de bebé dentro de un corazón sostenido por una mano.
+   - Autor: Magnific
+   - Origen: https://www.flaticon.es/icono-gratis/guarderia_12885612?term=guarderia&page=1&position=36&origin=search&related_id=12885612
+   - Licencia: Flaticon License
+
+4. Archivo: salon-de-clases.png
+   - Descripción: Icono de profesor con pizarra frente a alumnos.
+   - Autor: geotatah
+   - Origen: https://www.flaticon.es/icono-gratis/educacion_991922?term=salon+clase&page=1&position=1&origin=search&related_id=991922
+   - Licencia: Flaticon License
